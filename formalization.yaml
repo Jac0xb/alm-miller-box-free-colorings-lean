@@ -34,7 +34,7 @@ sources:
     authors: ["Jeremy F. Alm", "Alex Miller"]
     year: 2026
     location: "https://arxiv.org/abs/2611.19635"
-    type: "preprint"
+    type: "paper"
     relationship: "background"
     note: >-
       Submitted November 2026 (math.CO). Establishes box-free 2-colorings of n x n x n cubes for
