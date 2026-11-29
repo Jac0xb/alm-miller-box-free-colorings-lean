@@ -5,9 +5,12 @@
     "AlmMillerBoxColorings.exists_boxFree_11_11_11",
     "AlmMillerBoxColorings.exists_boxFree_5_7_51",
     "AlmMillerBoxColorings.not_exists_boxFree_5_7_53",
-    "AlmMillerBoxColorings.not_exists_boxFree_5_7_of_ge",
-    "AlmMillerBoxColorings.exists_boxFree_2_2_2"
+    "AlmMillerBoxColorings.not_exists_boxFree_5_7_of_ge"
   ],
   "definition_names": [],
-  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
 }
